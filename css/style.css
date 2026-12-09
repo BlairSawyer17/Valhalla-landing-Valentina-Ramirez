@@ -14,6 +14,7 @@
     /* Texto sobre fondo lima */
     --color-error: #FF6B6B;
     /* Campo correo inválido */
+    --gradiente-color: linear-gradient(304deg,rgba(13, 18, 28, 1) 75%, rgba(214, 249, 138, 0.64) 100%);
 
     --radio-pill: 999px;
     --radio-card: 24px;
@@ -62,6 +63,29 @@ p {
 
 .container {
     width: 90%;
+}
+
+img {
+    width: 10%;
+}
+
+.btn{
+    background: var(--color-accent);
+    border-radius: 1rem;
+    color: var(--color-on-accent);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.label{
+    background: transparent;
+    border: solid 1px var(--color-accent);
+    padding: var(--spacing-small);
+    border-radius: 1rem;
+    color: var(--color-muted);
+    text-align: center;
 }
 
 .header {
@@ -153,7 +177,145 @@ p {
         display: flex;
     }
 
-    @media (min-widht: 1200px) {
+    @media (min-width: 1200px) {
         align-items: normal;
+        position: sticky;
+        top: 0;
+        background-color: var(--color-bg);
+    }
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: var(--spacing-large);
+    width: 100%;
+    height: 70vh;
+    padding: var(--spacing-large);
+
+    h1 {
+        strong {
+                font-size: 2rem;
+                background: -webkit-linear-gradient(100deg, var(--color-accent), var(--color-text));
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+        }
+    }
+    p{
+        color: var(--color-muted);
+    }
+
+    form{
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        text-align: center;
+
+        input{
+            margin: 0;
+            height: var(--spacing-large);
+            border-radius: 1rem 0 0 1rem;
+            border: transparent;
+            padding: 0 var(--spacing-medium);
+        }
+        button{
+            margin: 0;
+            border-radius: 0 1rem 1rem 0;
+            border: transparent;
+            padding: 0 var(--spacing-medium);
+            font-weight: 600;
+        }
+        button:hover{
+            background: var(--color-muted);
+            color: var(--color-text);
+        }
+    }
+
+    @media (min-width: 1200px) {
+        margin: auto;
+        width: 90%;
+        h1{
+            font-size: 4rem;
+
+            strong{
+                font-size: 4rem;
+            }
+        }
+        p{
+            font-size: 2rem;
+        }
+
+        form{
+            width: 80%;
+            input{
+                width: 80%;
+                padding: var(--spacing-large);
+                font-size: 1rem;
+                background: transparent;
+                border: solid var(--color-accent);
+                color: var(--color-text);
+                font-weight: 600;
+            }
+            button{
+                width: 20%;
+                font-size: 1.5rem;
+            }
+        }
+    }
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: var(--spacing-medium);
+    height: 80vh;
+
+    .about-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: var(--spacing-small);
+
+        .label{
+            align-self: flex-start;
+            margin: var(--spacing-small);
+        }
+
+        a{
+            padding: var(--spacing-small);
+        }
+    }
+
+    .about-img{
+        width: 100%;
+        img{
+            width: 80%;
+            margin: auto;
+            border-radius: 4rem;
+            padding: var(--spacing-small);
+            border: solid 1px var(--color-accent);
+        }
+    }
+
+    @media (min-width: 1200px) {
+        flex-direction: row;
+
+        .about-content{
+            width: 50%;
+            padding: var(--spacing-medium);
+            p{
+                color: var(--color-muted);
+            }
+        }
+        .about-img{
+            width: 50%;
+        }
     }
 }
