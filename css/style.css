@@ -276,6 +276,7 @@ img {
     text-align: center;
     gap: var(--spacing-medium);
     height: 80vh;
+    margin: auto;
 
     .about-content{
         display: flex;
