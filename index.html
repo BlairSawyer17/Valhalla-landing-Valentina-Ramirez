@@ -16,18 +16,25 @@
 
 <body>
     <header class="header">
-        <a href="#">Valhalla</a>
+        <a class="logo" href="#">Valhalla</a>
 
-        <nav>
+        <input type="checkbox" id="menu">
+        <label for="menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+        </label>
+
+        <nav class="nav">
             <ul class="nav-bar">
-                <li class="nav-bar-item"><a href="#hero">Inicio</a></li>
+                <li class="nav-bar-item active"><a href="#hero">Inicio</a></li>
                 <li class="nav-bar-item"><a href="#about">Nosotros</a></li>
                 <li class="nav-bar-item"><a href="#services">Servicios</a></li>
-                <li class="nav-bar-item"><a href="#faq">asks</a></li>
+                <li class="nav-bar-item"><a href="#faq">Preguntas</a></li>
                 <li class="nav-bar-item"><a href="#testimonials">Testimonios</a></li>
             </ul>
         </nav>
+    </header>
 
+    <main>
         <section class="container hero" id="hero">
             <h1><strong>Soluciones inteligentes para hacer crecer</strong> tu negocio en línea</h1>
             <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
@@ -46,10 +53,10 @@
                 <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
                     vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
                     concretos para corregir.</p>
-                <a href="#services" class="btn">Conoce más</a>
+                <a href="#services" class="btn">Conoce más <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
             </article>
             <div class="about-img">
-                <img src="" alt="Chica programando en computador">
+                <img src="./assets/img/Girl-coder.jpg" alt="Chica programando en computador">
             </div>
         </section>
 
@@ -63,16 +70,16 @@
             <article class="services-list">
                 <ul>
                     <li>
-                        <h3>Publicación</h3>
+                        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-check preview-icon"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="m16 19 2 2 4-4"/></svg>Publicación</h3>
                         <p>Planea, revisa y publica cada versión con controles de calidad
                             automáticos.</p>
                     </li>
                     <li>
-                        <h3>Analítica</h3>
+                        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu preview-icon"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>Analítica</h3>
                         <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                     </li>
                     <li>
-                        <h3>Acompañamiento</h3>
+                        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-up preview-icon"><path d="m9 10 3-3 3 3"/><path d="M12 13V7"/><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M12 17v4"/><path d="M8 21h8"/></svg>Acompañamiento</h3>
                         <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
                             hallazgo.</p>
                     </li>
@@ -123,38 +130,52 @@
             <h2>Lo que dicen nuestros clientes</h2>
             <div>
                 <article>
-                    <h3>Amelia Ortiz</h3>
-                    <p class="role">Gerente general</p>
-                    <p class="description">Encontraron en una semana problemas que
+                    <div class="people">
+                        <img src="./assets/img/girl1.jpg" alt="">
+                        <div>
+                            <h3 class="name">Amelia Ortiz</h3>
+                            <p class="role">Gerente general</p>
+                        </div>
+                    </div>
+                    <p class="testimonial">Encontraron en una semana problemas que
                         llevábamos meses sin ver. El reporte fue clarísimo.</p>
                 </article>
                 <article>
-                    <h3>Jacobo Restrepo</h3>
-                    <p class="role">CTO</p>
-                    <p class="description">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                    <div class="people">
+                        <img src="./assets/img/man.jpg" alt="">
+                        <div>
+                            <h3 class="name">Jacobo Restrepo</h3>
+                            <p class="role">CTO</p>
+                        </div>
+                    </div>
+                    <p class="testimonial">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
                         Ahora auditamos cada trimestre.</p>
                 </article>
                 <article>
-                    <h3>Mariana Quintero,</h3>
-                    <p class="role">Líder de producto</p>
-                    <p class="description">Por fin un reporte técnico que todo el equipo
+                    <div class="people">
+                        <img src="./assets/img/girl2.jpg" alt="">
+                        <div>
+                            <h3 class="name">Mariana Quintero</h3>
+                            <p class="role">Líder de producto</p>
+                        </div>
+                    </div>
+                    <p class="testimonial">Por fin un reporte técnico que todo el equipo
                         entiende. Las prioridades quedaron claras desde el día uno.</p>
                 </article>
             </div>
         </section>
+    </main>
 
-        <footer class="footer">
-            © 2026 Valhalla. Todos los derechos reservados.
-            <ul class="links">
-                <li class="link"><a href="#about">Nosotros</a></li>
-                <li class="link"><a href="#services">Servicios</a></li>
-                <li class="link"><a href="#testimonials">Testimonios</a></li>
-                <li class="link"><a href="#hero">Volver arriba</a></li>
-            </ul>
-        </footer>
-
-
-    </header>
+    <footer class="footer">
+        © 2026 Valhalla. Todos los derechos reservados.
+        <ul class="links">
+            <li class="link"><a href="#about">Nosotros</a></li>
+            <li class="link"><a href="#services">Servicios</a></li>
+            <li class="link"><a href="#testimonials">Testimonios</a></li>
+            <li class="link"><a href="#hero">Volver arriba</a></li>
+        </ul>
+    </footer>
+    
 </body>
 
 </html>
